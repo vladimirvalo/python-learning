@@ -17,6 +17,14 @@ My Python exercises. I started in December 2026 and add new ones as I go.
 | `zbir_po_redu.py` | a loop inside a loop: a separate total for each row | 2026-12-30 |
 | `recnik_u_recniku.py` | a dictionary inside a dictionary, and a `for` loop through it | 2026-12-30 |
 
+## Code reviews
+
+I also learn by reading code. Each file in `reviews` uses shortened code from a small app written with AI. I predict what it prints, find a bug that was put there on purpose, and make a small change.
+
+| File | App the code comes from | Finished |
+|---|---|---|
+| `pregled_4.py` | inbox triage: checking the answer an AI gives | 2026-12-30 |
+
 ## Run
 
 You need Python 3.12 or newer and nothing else.
