@@ -12,6 +12,7 @@ My Python exercises. I started in December 2026 and add new ones as I go.
 | `liste.py` | lists: reading, adding, removing, sorting | 2026-12-23 |
 | `prosek.py` | a function that returns the average of a list | 2026-12-25 |
 | `while_gorivo.py` | `while` loop: how many days the fuel lasts | 2026-12-26 |
+| `recnici_ponavljanje.py` | a list of dictionaries again: a filter, and a sum inside a function | 2026-12-30 |
 
 ## Run
 
