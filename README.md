@@ -15,6 +15,7 @@ My Python exercises. I started in December 2026 and add new ones as I go.
 | `recnici_ponavljanje.py` | a list of dictionaries again: a filter, and a sum inside a function | 2026-12-30 |
 | `lista_u_listi.py` | a list inside a list, and a loop inside a loop | 2026-12-30 |
 | `zbir_po_redu.py` | a loop inside a loop: a separate total for each row | 2026-12-30 |
+| `recnik_u_recniku.py` | a dictionary inside a dictionary, and a `for` loop through it | 2026-12-30 |
 
 ## Run
 
