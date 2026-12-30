@@ -17,6 +17,7 @@ My Python exercises. I started in December 2026 and add new ones as I go.
 | `zbir_po_redu.py` | a loop inside a loop: a separate total for each row | 2026-12-30 |
 | `recnik_u_recniku.py` | a dictionary inside a dictionary, and a `for` loop through it | 2026-12-30 |
 | `try_except.py` | `try` and `except`: text that is not a number | 2026-12-30 |
+| `try_recnik.py` | a list, a dictionary and `try` together: prices written as text | 2026-12-30 |
 
 ## Code reviews
 
