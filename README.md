@@ -14,6 +14,7 @@ My Python exercises. I started in December 2026 and add new ones as I go.
 | `while_gorivo.py` | `while` loop: how many days the fuel lasts | 2026-12-26 |
 | `recnici_ponavljanje.py` | a list of dictionaries again: a filter, and a sum inside a function | 2026-12-30 |
 | `lista_u_listi.py` | a list inside a list, and a loop inside a loop | 2026-12-30 |
+| `zbir_po_redu.py` | a loop inside a loop: a separate total for each row | 2026-12-30 |
 
 ## Run
 
