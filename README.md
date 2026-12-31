@@ -25,6 +25,8 @@ I also learn by reading code. Each file in `reviews` uses shortened code from a 
 
 | File | App the code comes from | Finished |
 |---|---|---|
+| `pregled_1.py` | inbox triage: how urgent an email is | 2026-12-26 |
+| `pregled_2.py` | sky clock: weather advice | 2026-12-26 |
 | `pregled_4.py` | inbox triage: checking the answer an AI gives | 2026-12-30 |
 
 ## Run
