@@ -28,7 +28,7 @@ for naziv in cene:
 
 # 2. Mušterija traži dve usluge. Saberi koliko koštaju.
 #    Koristiš rečnik cene i ovu listu, već je napravljena:
-trazeno = ["ulje", "kvacilo"]
+trazeno = ["ulje", "kocnice","kvacilo"]
 #    1) Napravi promenljivu ukupno i stavi u nju 0.
 #    2) Napravi for petlju kroz listu trazeno. Promenljiva u petlji je usluga.
 #    3) U petlji pročitaj cenu te usluge iz rečnika cene, pretvori je sa float
@@ -39,7 +39,12 @@ trazeno = ["ulje", "kvacilo"]
 # Piši ispod:
 ukupno=0
 for usluga in trazeno:
-    ukupno+=float(cene[usluga])
+    try:
+       ukupno+=float(cene[usluga])
+       print(cene[usluga])
+    except ValueError:
+        print("nemamo")
+    
 print(ukupno)
 
 
