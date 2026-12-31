@@ -18,6 +18,7 @@ My Python exercises. I started in December 2026 and add new ones as I go.
 | `recnik_u_recniku.py` | a dictionary inside a dictionary, and a `for` loop through it | 2026-12-30 |
 | `try_except.py` | `try` and `except`: text that is not a number | 2026-12-30 |
 | `try_recnik.py` | a list, a dictionary and `try` together: prices written as text | 2026-12-30 |
+| `ponuda.py` | a price quote for a customer: list, dictionary, function and `try` | 2026-12-31 |
 
 ## Code reviews
 
