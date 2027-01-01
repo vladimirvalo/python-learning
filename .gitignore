@@ -3,3 +3,4 @@ __pycache__/
 .env
 exercises/izvestaj.txt
 exercises/plata.txt
+exercises/cene_nove.json
