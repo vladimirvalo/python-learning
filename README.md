@@ -20,6 +20,7 @@ My Python exercises. I started in December 2026 and add new ones as I go.
 | `try_recnik.py` | a list, a dictionary and `try` together: prices written as text | 2026-12-30 |
 | `ponuda.py` | a price quote for a customer: list, dictionary, function and `try` | 2026-12-31 |
 | `delovi.py` | spare parts: a price from a dictionary, and counting the ones that have a price | 2026-12-31 |
+| `fajlovi.py` | reading numbers from a text file, adding them up, and writing the total to a new file | 2027-01-01 |
 
 ## Code reviews
 
@@ -38,4 +39,11 @@ You need Python 3.12 or newer and nothing else.
 
 ```
 python exercises/liste.py
+```
+
+`fajlovi.py` looks for `troskovi.txt` in the current folder, so run it from `exercises`:
+
+```
+cd exercises
+python fajlovi.py
 ```
