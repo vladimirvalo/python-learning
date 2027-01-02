@@ -28,6 +28,7 @@ My Python exercises. I started in December 2026 and add new ones as I go.
 | `fajlovi_2.py` | files again: hours from a file, the pay in a new file, and adding text to its end | 2027-01-01 |
 | `json_cene.py` | JSON: load prices from a file, add a new one, and save them | 2027-01-01 |
 | `klase.py` | classes: customers and their debts, objects in a list, and a function inside a class | 2027-01-02 |
+| `klase_2.py` | classes again, from scratch: workers, their pay, and who works full time | 2027-01-02 |
 
 ## Code reviews
 
