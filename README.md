@@ -40,6 +40,7 @@ I also learn by reading code. Each file in `reviews` uses shortened code from a 
 | `pregled_2.py` | sky clock: weather advice | 2026-12-26 |
 | `pregled_4.py` | inbox triage: checking the answer an AI gives | 2026-12-30 |
 | `pregled_4b.py` | inbox triage: finding a name or phone number the AI made up | 2026-12-31 |
+| `pregled_5.py` | invoice reminders: one letter for each customer | 2027-01-02 |
 
 ## Run
 
