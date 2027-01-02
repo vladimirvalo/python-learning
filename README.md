@@ -14,6 +14,8 @@ My Python exercises. I started in December 2026 and add new ones as I go.
 | `while_gorivo.py` | `while` loop: how many days the fuel lasts | 2026-12-26 |
 | `mala_kasa_2.py` | a small cash register: dictionary, `while` and input together | 2026-12-27 |
 | `recnik_citanje.py` | reading from a dictionary | 2026-12-27 |
+| `recnik_get.py` | `.get` and `None`: what to do when something is missing | 2026-12-28 |
+| `funkcija_if.py` | `if` and `else` inside a function | 2026-12-28 |
 | `recnici_ponavljanje.py` | a list of dictionaries again: a filter, and a sum inside a function | 2026-12-30 |
 | `lista_u_listi.py` | a list inside a list, and a loop inside a loop | 2026-12-30 |
 | `zbir_po_redu.py` | a loop inside a loop: a separate total for each row | 2026-12-30 |
